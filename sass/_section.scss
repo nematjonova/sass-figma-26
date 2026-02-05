@@ -1,0 +1,90 @@
+.first{
+    background-image: url(./first1.png);
+    height: 1380px;
+    rotate: -180%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 223px 27px;
+    .card{
+        display: flex;
+        flex-direction: column;
+        gap: 19px;
+        .cardtext{
+           display: flex;
+        flex-direction: column;
+        gap: 10px;    
+        }
+    }
+}
+.third{
+    background-image: url(./alexander-andrews-fsH1KjbdjE8-unsplash\ 3.png);
+    height: 1113px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+.gallery {
+  display: flex;
+  gap: -10px;
+}
+
+.gallery img {
+  width: 294px;
+  height: 360px;
+  object-fit: cover;
+  border-radius: 20px;
+  opacity: 0.5;
+  transform: scale(0.9);
+  transition: all 0.4s ease;
+}
+
+/* o‘rtadagi katta rasm */
+.gallery img.active {
+  width: 320px;
+  height: 420px;
+  opacity: 1;
+  transform: scale(1);
+  box-shadow: 0 20px 40px rgba(0,0,0,0.6);
+}
+.gallery img:hover {
+  opacity: 1;
+  transform: scale(1);
+}
+}
+.five{
+    height: 913px;
+    background-image: url(./end.png);
+    padding: 208px 120px;
+    display: flex;
+    flex-direction: column;
+    gap: 86px;
+           .fivetext{
+        display: flex;
+        flex-direction: column;
+        text-align: center;
+           gap: 47px;
+
+       }
+    .fiv{
+        display: flex;
+        align-items: center;
+       gap: 100px;
+       width: 1326px;
+       justify-content: space-between;
+       padding: 100px 90px;
+       background-color: black;
+
+    }
+    .vec1{
+        position: absolute;
+        margin-top:-200px;
+    }
+       .vec2{
+        position: absolute;
+        margin-top: -150px;
+        margin-left: 150px;
+    }
+    .p{
+        text-align: center;
+    }
+}

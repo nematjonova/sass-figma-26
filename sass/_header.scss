@@ -1,0 +1,45 @@
+header{
+    background-image: url(./headerback.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 1380px;
+}
+.head{
+    background-image: url(./navback.png);
+    width: 1240px;
+height: 924px;
+background-position: center;
+margin-top: 132px ;
+margin-left: 149px;
+.headpeople1{
+    position: absolute;
+    margin-left: -70px;
+    margin-top: -80px;
+}
+.headtext{
+    padding: 49px 280px;
+    display: flex;
+    flex-direction:column ;
+    gap: 35px;
+}
+.headpeople2{
+margin-left: 850px;
+margin-top: -270px;
+    position: absolute;
+}
+.headvector{
+    position: absolute;
+    margin-top: -330px;
+    margin-left: 830px;
+}
+.exler{
+        margin-top: -300px;
+    margin-left: 843px;
+    position: absolute;
+}
+.riw{
+    position: absolute;
+    margin-left: 840px;
+margin-top: -270px;
+}
+}
